@@ -1,0 +1,159 @@
+.book-list {
+  padding: 40px 60px;
+  background: #f3f4f6;
+  min-height: 100vh;
+}
+
+/* GRID */
+.books-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+/* CARD */
+.book-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #e5e7eb;
+  transition: 0.3s ease;
+}
+
+.book-card:hover {
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  transform: translateY(-4px);
+}
+
+/* IMAGE */
+.book-image {
+  height: 260px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.book-image img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+/* CONTENT */
+.book-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+/* TITLE */
+.book-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111;
+  margin-bottom: 6px;
+  min-height: 40px;
+}
+
+/* AUTHOR */
+.book-author {
+  font-size: 13px;
+  color: #565959;
+  margin-bottom: 10px;
+}
+
+/* PRICE */
+.book-price {
+  font-size: 20px;
+  font-weight: bold;
+  color: #b12704;
+  margin-bottom: 6px;
+}
+
+/* STOCK */
+.book-stock {
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.in-stock {
+  color: #007600;
+}
+
+.out-of-stock {
+  color: #b91c1c;
+}
+
+/* BUTTONS */
+.book-actions {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.btn-details {
+  background: #f0f2f2;
+  border: 1px solid #d5d9d9;
+  border-radius: 20px;
+  padding: 8px;
+  font-size: 14px;
+  text-align: center;
+  cursor: pointer;
+  text-decoration: none;
+  color: #0f1111;
+}
+
+.btn-details:hover {
+  background: #e3e6e6;
+}
+
+.btn-add-cart {
+  background: #ffd814;
+  border: 1px solid #fcd200;
+  border-radius: 20px;
+  padding: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn-add-cart:hover {
+  background: #f7ca00;
+}
+
+.btn-add-cart {
+  padding: 14px 28px;
+  background: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+  font-size: 16px;
+}
+
+.btn-add-cart:hover {
+  background: #4f46e5;
+  transform: translateY(-3px);
+}
+
+.btn-buy-now {
+  padding: 14px 28px;
+  background: #25d366;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+  font-size: 16px;
+}
+
+.btn-buy-now:hover {
+  background: #1ebe5d;
+  transform: translateY(-3px);
+}
